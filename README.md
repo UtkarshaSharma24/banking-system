@@ -26,20 +26,37 @@ A secure backend banking application developed using Java and Spring Boot. It pr
 - Prevent unauthorized account access
 - Validate transaction amounts
 - Centralized exception handling
-- Duplicate email and mobile number protection
+- Duplicate customer registration protection
 
 ## Project Structure
 
 ```text
-src/main/java/com/banking
-├── controller
-├── service
-├── repository
-├── entity
-├── dto
-├── security
-├── exception
-└── BankingSystemApplication.java
+src/
+├── main/
+│   ├── java/
+│   │   └── Banking/
+│   │       └── and/
+│   │           └── Transaction/
+│   │               └── Management/
+│   │                   └── System/
+│   │                       ├── controller/
+│   │                       ├── dto/
+│   │                       ├── entity/
+│   │                       ├── exception/
+│   │                       ├── repository/
+│   │                       ├── security/
+│   │                       ├── service/
+│   │                       └── BankingSystemApplication.java
+│   └── resources/
+│       └── application.properties
+└── test/
+    └── java/
+        └── Banking/
+            └── and/
+                └── Transaction/
+                    └── Management/
+                        └── System/
+                            └── BankingSystemApplicationTests.java
 ```
 
 ## API Endpoints
@@ -65,7 +82,11 @@ Create a MySQL database:
 CREATE DATABASE banking_system;
 ```
 
-Configure your database credentials and JWT secret in `application.properties` using environment variables.
+Configure database credentials and JWT secret using environment variables:
+
+- `DB_USERNAME`
+- `DB_PASSWORD`
+- `APP_JWT_SECRET`
 
 Never commit database passwords or JWT secrets to GitHub.
 
@@ -83,7 +104,7 @@ git clone https://github.com/UtkarshaSharma24/banking-system.git
 cd banking-system
 ```
 
-3. Configure MySQL and required environment variables.
+3. Configure MySQL and the required environment variables.
 
 4. Run the application on Windows:
 
@@ -123,3 +144,5 @@ Centralized exception handling provides structured API responses for:
 **Utkarsh Sharma**
 
 GitHub: [UtkarshaSharma24](https://github.com/UtkarshaSharma24)
+
+Project Repository: [Banking Management System](https://github.com/UtkarshaSharma24/banking-system)
